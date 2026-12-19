@@ -1,0 +1,65 @@
+Abhracode 1.0.10 Public Beta
+Third-party and component notices
+
+The license texts and attributions supplied with the application apply to the
+corresponding components. Product terms preserve those separate licenses.
+
+- The bundled engine's MIT license is installed as engine/LICENSE. Engine
+  attributions are in engine/THIRD_PARTY_NOTICES.md. The bundled npm packages
+  carry their license files under engine/node_modules.
+- The bundled Node.js runtime license and component notices are installed as
+  licenses/node-LICENSE.txt.
+- Frontend notices are installed as frontend/THIRD-PARTY-NOTICES.md and
+  frontend/dist/THIRD-PARTY-NOTICES.md. They cover React, React DOM, Scheduler,
+  React Resizable Panels, Lucide and Feather icons, the lucide-animated CSS
+  adaptation, Tailwind output, and the Plus Jakarta Sans and IBM Plex Mono fonts.
+  They also carry the supplemental frontend runtime notices below.
+- Microsoft WebView2 SDK notices are installed as licenses/WebView2-LICENSE.txt
+  and licenses/WebView2-NOTICE.txt.
+- Microsoft.Data.Sqlite.Core and the SQLitePCLRaw assemblies are covered by
+  protected/THIRD-PARTY-NOTICES.md, licenses/Microsoft.Data.Sqlite-MIT.txt and
+  licenses/Apache-2.0.txt. The assemblies use the Windows-supplied winsqlite3.dll.
+- The React Bits Antigravity adaptation is included in the application.
+  licenses/ReactBits-LICENSE.md contains its license and Commons Clause terms.
+  Upstream license is at https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md.
+
+Setup includes WiX Burn 7.0.1, copyright .NET Foundation and contributors,
+under the Microsoft Reciprocal License. The bootstrapper contains
+WiX-LICENSE.txt. Corresponding WiX source and license are available at
+https://github.com/wixtoolset/wix/tree/642f1a0f7c857ffa4fc9fa3f9d1433aab895dd29.
+Source archive:
+https://codeload.github.com/wixtoolset/wix/zip/642f1a0f7c857ffa4fc9fa3f9d1433aab895dd29
+
+Windows, Git for Windows, Microsoft .NET Desktop Runtime and Microsoft Edge
+WebView2 Evergreen Runtime have separate terms. Ask about component notices at
+abhrasmp@gmail.com.
+
+Supplemental frontend runtime notices
+The installed frontend includes Vite 8.4.0 preload support and Rolldown 1.3.4
+runtime helpers, including the es-module-shims-derived modulepreload polyfill.
+The applicable MIT notices accompany these portions below.
+
+MIT License
+Copyright (c) 2019-present, VoidZero Inc. and Vite contributors
+Copyright (c) 2024-present VoidZero Inc. & Contributors
+Copyright (C) 2018-2021 Guy Bedford
+Copyright (c) 2020 Evan Wallace
+Copyright (c) 2017 Rollup contributors (https://github.com/rollup/rollup/graphs/contributors)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

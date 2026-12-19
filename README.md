@@ -13,7 +13,7 @@ Free to use, with no Abhracode account, subscription, or ads.
 
 [Explore the workspace](#a-workspace-for-review) · [Get started](#get-started) · [Privacy and security](#privacy-and-security) · [FAQ](#faq) · [Support](SUPPORT.md)
 
-> **Pre-release for Windows x64.** The public installer and managed Gemini enrollment are currently unavailable. Gemini setup will depend on release support and Google account eligibility.
+> **Public Beta for Windows x64.** Managed Gemini enrollment is closed. Local work and Independent Gemini setup are available.
 
 ## A workspace for review
 
@@ -50,15 +50,15 @@ Review the command, working folder, and possible effects before deciding.
 
 ## Get started
 
-1. **Get the signed Windows MSI.** When a stable release is available, check the supported Windows version and prerequisites, verify the checksum, and confirm the publisher in Windows. [Installation guide](INSTALL.md)
+1. **Get Abhracode-Setup.exe** from the official Direct release. Check the prerequisites and review the unsigned installer guidance. [Installation guide](INSTALL.md)
 2. **Open a folder in Restricted mode.** Start with a disposable project. Inspect a file and read any review prompt before approving an action.
-3. **Connect Gemini if your release supports it.** In Abhracode, open **Local engineering → Connect Gemini**. Follow the connection card in your own eligible Gemini account. Confirm the selected project and keep your device recovery code private. [Connection and recovery guide](GEMINI.md)
+3. **Connect Gemini if eligible.** In **Settings → Connection**, choose Independent and follow the guide for your authorized Tailscale network. [Connection and recovery guide](GEMINI.md)
 
 ## Privacy and security
 
 **Local work.** Abhracode stores project settings, history, and recovery records on the PC. It sends no product telemetry. Logs and checkpoints can still contain sensitive information. Keep them private.
 
-**Optional connected work.** The gateway processes connection information, requests, and results over encrypted connections. Selected project content and command output can reach Google. Review Gemini’s History settings and the privacy notice supplied with the release before you connect.
+**Optional connected work.** Independent uses your authorized Tailscale network. Selected project content and command output can reach Google. Review the [Privacy Notice](PRIVACY.md) and your Gemini History settings before connecting.
 
 **Windows permissions.** Restricted mode gives you a chance to approve sensitive actions. Approved commands can reach files outside the selected folder and use the network with your Windows permissions. Use a project you trust and keep backups.
 
@@ -67,7 +67,7 @@ Review the command, working folder, and possible effects before deciding.
 <details>
 <summary>When can I download Abhracode?</summary>
 
-The public installer is pending. The official distribution channel is [GitHub Releases](https://github.com/abhrasmp/Abhracode/releases). Published versions will list the supported Windows builds, prerequisites, verified publisher, and included features.
+Get the Public Beta for native x64 Windows from [GitHub Releases](https://github.com/abhrasmp/Abhracode/releases). See the [installation guide](INSTALL.md) for prerequisites.
 
 </details>
 
@@ -87,12 +87,12 @@ Uninstalling removes the app. Projects, some local records, Google grants, and h
 
 ## Support
 
-Use [GitHub Issues](https://github.com/abhrasmp/Abhracode/issues) for ordinary bugs. Email [abhrasmp@gmail.com](mailto:abhrasmp@gmail.com) for private support, privacy requests, and grievances. Use GitHub’s private reporting form for vulnerabilities. [Support guide](SUPPORT.md) · [Security policy](SECURITY.md)
+Email abhrasmp@gmail.com for bugs, support, privacy requests and grievances. Use GitHub’s private reporting form for vulnerabilities. Send only the minimum redacted information. [Support guide](SUPPORT.md) · [Security policy](SECURITY.md)
 
 ---
 
 **Abhracode** · Developed by **Abhra**, an independent developer in India.
 
-[Support](SUPPORT.md) · [Security](SECURITY.md) · [GitHub Releases](https://github.com/abhrasmp/Abhracode/releases)
+[Terms](TERMS.md) · [Privacy](PRIVACY.md) · [Notices](NOTICES.txt) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [GitHub Releases](https://github.com/abhrasmp/Abhracode/releases)
 
 For release notifications, sign in to GitHub and select **Watch → Custom → Releases** on this repository.
