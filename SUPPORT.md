@@ -2,7 +2,7 @@
 
 [← Abhracode home](README.md)
 
-Get the current Windows Public Beta from [GitHub Releases](https://github.com/abhrasmp/Abhracode/releases). Managed enrollment is closed.
+Get the Windows public beta from the [latest release](https://github.com/abhrasmp/Abhracode/releases/latest). Managed is temporarily unavailable. For common installer, connection, and update issues, see [Troubleshooting](INSTALL.md#troubleshooting).
 
 ## Choose the right channel
 
