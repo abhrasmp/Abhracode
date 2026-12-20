@@ -1,12 +1,12 @@
-# Abhracode v1.0.10 Public Beta terms
+# Abhracode v1.0.11 Public Beta terms
 
-Abhra publishes this beta as a personal, non-commercial project. These terms apply to version 1.0.10 from its official publication date. For support, privacy requests and grievances, email abhrasmp@gmail.com.
+Abhra publishes this beta as a personal, non-commercial project. These terms apply to version 1.0.11 from its official publication date. For support, privacy requests and grievances, email abhrasmp@gmail.com.
 
 ## Desktop license
 
 The publisher gives you non-exclusive permission to install and run this beta and make reasonable backup copies without charge, for personal or professional use on Windows devices you are authorized to use. This permission covers every component of the distributed release that the publisher owns or is authorized to license on these terms, including all such components needed to install and run the application.
 
-The following list identifies the original portions within the publisher’s proprietary scope for version 1.0.10.
+The following list identifies the original portions within the publisher’s proprietary scope for version 1.0.11.
 
 - **Windows desktop shell and lifecycle.** The original portions of `desktop/Program.cs`, `desktop/DesktopWindow.cs`, `desktop/DesktopLifecycle.cs`, `desktop/SingleInstanceCoordinator.cs`, `desktop/StartupRegistration.cs`, `desktop/TrayCompanion.cs` and `desktop/WindowPlacementStore.cs`.
 - **Abhracode update experience and application-specific update handling.** The original portions of `desktop/DesktopUpdateHost.cs`, `desktop/DesktopUpdates.cs`, `desktop/DirectUpdateFloor.cs`, `desktop/ReleaseFeed.cs`, `desktop/UpdateRules.cs` and `frontend/src/components/settings/SoftwareUpdates.tsx`.
@@ -20,13 +20,13 @@ Third-party material, separately licensed portions, and portions outside the pub
 
 Use folders and data you have authority to access and share. You retain whatever rights you hold in your work. The beta terms do not transfer those rights to the publisher. Review AI-generated code and commands for correctness, security, rights and suitability before using or distributing the results.
 
-AI suggestions and tool calls can be wrong, unsafe or destructive. They can overwrite or delete files, change dependencies or settings, expose information, or affect systems accessible to your Windows account. Review the proposed action, affected files, working folder and permissions before approving. Restricted mode presents reviews for sensitive actions. Full Access permits more operations under your Windows permissions. Emergency Pause can interrupt some ongoing work. It cannot reverse actions that already completed.
+AI suggestions and tool calls can be wrong, unsafe or destructive. They can overwrite or delete files, change dependencies or settings, expose information, or affect systems accessible to your Windows account. Review the proposed action, affected files, working folder and permissions before approving. Independent uses Restricted mode only and requires local approval for commands. Commands run with your Windows permissions and can act outside the selected folder. Where available, Full Access lets eligible operations proceed without repeated reviews during the session. Emergency Pause can interrupt some ongoing work. It cannot reverse actions that already completed.
 
 Use a test copy or branch first. Keep separate, tested backups of important projects and settings before connecting a model, approving a destructive operation or upgrading. Keep human review over production deployments and irreversible changes. The public beta is intended for development and evaluation. Use an independently validated workflow wherever an error could cause serious harm.
 
 ## Connected services and acceptable use
 
-Use Gemini, Tailscale, GitHub and any other provider through an account, plan and network that qualify for your use. Keep credentials and recovery codes private. Observe applicable laws, intellectual-property and privacy rights, third-party terms, organization policies and provider limits. The beta is an independent project. Provider names identify interoperating services. They do not imply sponsorship, endorsement or affiliation.
+Use Gemini, Tailscale, GitHub and any other provider through an account, plan and network that qualify for your use. Keep credentials and recovery codes private. Observe applicable laws, intellectual-property and privacy rights, third-party terms, organization policies and provider limits. Do not use the connection to relay tasks to autonomous agents, automate the Gemini website or switch accounts to extend usage limits. The beta is an independent project. Provider names identify interoperating services. They do not imply sponsorship, endorsement or affiliation.
 
 Do not use the app or its associated services to access systems or data without permission, deliver malware, steal credentials, distribute illegal or infringing content, disrupt a service, deceive people about identity or origin, or bypass eligibility, network policy, authorization, security controls or rate limits. The publisher may suspend an affected hosted connection where reasonably necessary to stop abuse, address a security incident, comply with law or respect provider limits. Local software licenses and mandatory remedies continue to apply.
 

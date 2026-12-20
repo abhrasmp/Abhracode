@@ -1,4 +1,4 @@
-Abhracode 1.0.10 Public Beta
+Abhracode 1.0.11 Public Beta
 Third-party and component notices
 
 The license texts and attributions supplied with the application apply to the
